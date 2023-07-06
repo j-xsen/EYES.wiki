@@ -13,7 +13,7 @@
 |`render`|[NodePath](https://docs.panda3d.org/1.10/python/reference/panda3d.core.NodePath)|Base of 3D scene|
 |`debugger`|[Notifier](https://docs.panda3d.org/1.10/python/reference/direct.directnotify.Notifier)|The jxndbg Debugger|
 |`loader`|[Loader](https://docs.panda3d.org/1.10/python/reference/direct.showbase.Loader)|The Panda3D Loader object|
-|`type`|ObjectType|CUBE or EYE|
+|`type`|[ObjectType](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.Object.py#class-object)|CUBE or EYE|
 |`pos`|[LVector3](https://docs.panda3d.org/1.10/python/reference/panda3d.core.LVector3)|Position of object|
 |`hpr`|[LVector3](https://docs.panda3d.org/1.10/python/reference/panda3d.core.LVector3)|Rotation of object|
 |`scale`|Integer|Scale of object|
