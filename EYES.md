@@ -1,5 +1,29 @@
-A project which ventures into creating digital art through the use of [Panda3D](https://awesomeopensource.com/project/elangosundar/awesome-README-templates).
+# config
 
-Generates GIFs from screenshots taken of a collage of EYES staring.
+[Config.py](https://github.com/j-xsen/EYES/wiki/EYES.config.Config.py)
 
-![Example GIF](https://raw.githubusercontent.com/j-xsen/EYES/main/example.gif)
+# src
+
+## objects
+
+Cube.py
+
+Eye.py
+
+Object.py
+
+Part.py
+
+WorldObjectHolder.py
+
+## utility
+
+Color.py
+
+Functions.py
+
+GifMaker.py
+
+Map.py
+
+World.py
