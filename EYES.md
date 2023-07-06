@@ -6,7 +6,7 @@
 
 ## objects
 
-Cube.py
+[Cube.py](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.Cube.py)
 
 Eye.py
 
