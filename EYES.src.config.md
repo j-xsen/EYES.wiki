@@ -1,1 +1,0 @@
-[Config.py](https://github.com/j-xsen/EYES/wiki/EYES.src.config.Config.py)
