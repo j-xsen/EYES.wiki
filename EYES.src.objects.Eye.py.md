@@ -1,4 +1,4 @@
-# Class Eye (Inherits from Object)
+# Class Eye (Inherits from [Object](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.Object.py#class-object))
 
 |Variable|Type|Description|
 |--|--|--|
