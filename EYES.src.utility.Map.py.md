@@ -9,7 +9,7 @@
 |`max_z`|Integer|Top Border|
 |||Borders have a -1 to 1 range|
 
-# Map
+# Class Map
 
 |Variable|Type|Description|
 |--|--|--|
