@@ -9,7 +9,7 @@
 |Variable|Type|Description|
 |--|--|--|
 |`intervals`|List|The different layers of the Eye|
-|`sequences`|List|If they eye is open|
+|`sequences`|List|If the eye is open|
 |`render`|[NodePath](https://docs.panda3d.org/1.10/python/reference/panda3d.core.NodePath)|Base of 3D scene|
 |`debugger`|[Notifier](https://docs.panda3d.org/1.10/python/reference/direct.directnotify.Notifier)|The jxndbg Debugger|
 |`loader`|[Loader](https://docs.panda3d.org/1.10/python/reference/direct.showbase.Loader)|The Panda3D Loader object|
@@ -17,4 +17,4 @@
 |`pos`|[LVector3](https://docs.panda3d.org/1.10/python/reference/panda3d.core.LVector3)|Position of object|
 |`hpr`|[LVector3](https://docs.panda3d.org/1.10/python/reference/panda3d.core.LVector3)|Rotation of object|
 |`scale`|Integer|Scale of object|
-|`object_id`|Integer|Unique ID for WorldObjectHolder holding this|
+|`object_id`|Integer|Unique ID for the [WorldObjectHolder](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.WorldObjectHolder.py#class-worldobjectholder) holding this|
