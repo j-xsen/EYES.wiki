@@ -3,5 +3,5 @@
 |Variable|Type|Description|
 |--|--|--|
 |`parts`|Dictionary|The different layers of the Eye|
-|`open`|Boolean|If they eye is open|
-|`variant`|Geom|Square used to build cube|
+|`open`|Boolean|If they Eye is open|
+|`variant`|Integer|The Eye variant|
