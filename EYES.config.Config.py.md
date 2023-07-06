@@ -23,4 +23,4 @@
 |`max_hpr_y`|25|Maximum P position to create Objects|
 ||
 |`color_groups`|--|Dictionary of [ColorGroups](https://github.com/j-xsen/EYES/wiki/EYES.src.utility.Color.py#class-colorgroup) that can be used in MapNodes|
-|`maps`|--|Dictionary of Maps to choose from|
+|`maps`|--|Dictionary of [Maps](https://github.com/j-xsen/EYES/wiki/EYES.src.utility.Map.py#class-map) to choose from|
