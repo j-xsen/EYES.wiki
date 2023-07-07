@@ -2,7 +2,7 @@
 
 |Variable|Type|Description|
 |--|--|--|
-|`frames`|List|List of [Images](https://pillow.readthedocs.io/en/stable/reference/Image.html) to render|
-|`src`|String|Source to read images from|
+|`frames`|List of [Images](https://pillow.readthedocs.io/en/stable/reference/Image.html)|List of Images to render|
+|`src`|String|Source to read [Images](https://pillow.readthedocs.io/en/stable/reference/Image.html) from|
 |`srcprefix`|String|The filename to append to src|
 |`output`|String|Location to output render|
