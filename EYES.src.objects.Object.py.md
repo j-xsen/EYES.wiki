@@ -8,8 +8,8 @@
 
 |Variable|Type|Description|
 |--|--|--|
-|`intervals`|List|The different layers of the Eye|
-|`sequences`|List|If the eye is open|
+|`intervals`|List|The intervals created by this Object|
+|`sequences`|List|The sequences created by this Object|
 |`render`|[NodePath](https://docs.panda3d.org/1.10/python/reference/panda3d.core.NodePath)|Base of 3D scene|
 |`debugger`|[Notifier](https://docs.panda3d.org/1.10/python/reference/direct.directnotify.Notifier)|The jxndbg Debugger|
 |`loader`|[Loader](https://docs.panda3d.org/1.10/python/reference/direct.showbase.Loader)|The Panda3D Loader object|
