@@ -8,22 +8,22 @@
 
 [Cube.py](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.Cube.py)
 
-Eye.py
+[Eye.py](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.Eye.py)
 
-Object.py
+[Object.py](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.Object.py)
 
-Part.py
+[Part.py](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.Part.py)
 
-WorldObjectHolder.py
+[WorldObjectHolder.py](https://github.com/j-xsen/EYES/wiki/EYES.src.objects.WorldObjectHolder.py)
 
 ## utility
 
-Color.py
+[Color.py](https://github.com/j-xsen/EYES/wiki/EYES.src.utility.Color.py)
 
-Functions.py
+[Functions.py](https://github.com/j-xsen/EYES/wiki/EYES.src.utility.Functions.py)
 
-GifMaker.py
+[GifMaker.py](https://github.com/j-xsen/EYES/wiki/EYES.src.utility.GifMaker.py)
 
-Map.py
+[Map.py](https://github.com/j-xsen/EYES/wiki/EYES.src.utility.Map.py)
 
-World.py
+[World.py](https://github.com/j-xsen/EYES/wiki/EYES.src.utility.World.py)
