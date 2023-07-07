@@ -13,7 +13,7 @@
 
 |Variable|Type|Description|
 |--|--|--|
-|`nodes`|List|List of MapNodes|
+|`nodes`|List of MapNodes|MapNodes for this Map|
 |`fuzz`|Integer|Amount of fuzz to apply to the MapNodes|
 |`weight`|Integer|Chance of accepting fuzz|
 |`name`|String|The name of the Map|
