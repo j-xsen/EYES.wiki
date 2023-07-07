@@ -5,4 +5,4 @@
 |Variable|Type|Description|
 |--|--|--|
 |`name`|String|The name of this ColorGroup|
-|`colors`|List of Colors|If they eye is open|
+|`colors`|List of Colors|Colors to choose from|
